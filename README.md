@@ -4,6 +4,11 @@
 
 Independent developer. I've been working online since 2008, when I sold my first website template through Craigslist. I was mentored by two partners (a relationship dating to 2004) and built two short-lived websites with them — a first site in 2010, then a furniture site in 2017, monetized with display ads and Amazon affiliate links, that ran for a few months. I ran a freelance marketplace business at ~$2,000/month at its peak, drove professionally across the Phoenix metro — and I now build software by directing AI coding agents: I write the specs and plans, set the verification gates, review what lands, and keep the reasoning in the commit history.
 
+**Open to:** autonomous-vehicle support, teleoperations, and technical support roles in the Phoenix/Chandler area.
+**Contact:** ogneocortext@gmail.com
+
+The work below runs like a small remote operations desk: autonomous agents working live under my direction, real-time dashboards and event streams monitored while they run, and failures caught against written verification gates before anything is called done. Before software, I drove professionally across the Phoenix metro for three years (Lyft, Uber, Uber Eats), so the road side of teleoperations is not theory to me.
+
 ## What I'm building
 
 - **[Native Media AI Studio](https://github.com/ogneocortext/Native-Media-AI-Studio)** — a local music-video production platform. React + TypeScript + Remotion front end, FastAPI backend, ComfyUI generation, GPU audio analysis, all targeted at an 8 GB VRAM home workstation. 600+ commits, a written decision log (D1–D40+), and checker scripts that gate every push.
@@ -24,8 +29,6 @@ Independent developer. I've been working online since 2008, when I sold my first
 - 2018–2021 — rideshare & food-delivery driver, Phoenix metro (Lyft, Uber/Uber Eats fleet)
 - 2024–present — independent online income operations & platform research (earnings ledgers, platform vetting)
 - 2024–present — studying AI (2024), then AI-assisted software development (2025–present)
-
-Currently targeting **autonomous-vehicle support / teleoperations** and **technical support** roles in the Phoenix/Chandler area — work that uses the road knowledge, real-time systems comfort, and self-directed remote-work discipline above.
 
 ## Tools
 
